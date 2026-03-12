@@ -1,0 +1,4 @@
+Jump = 0.1
+game.Players.LocalPlayer.Character.Humanoid.JumpPower = Jump
+local Speed = 99999999
+game.Players.LocalPlayer.Character.Humanoid.WalkSpeed = Speed
